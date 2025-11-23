@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>&#x2654;Gautam's chess academy</title>
+  <link rel="icon" type="image/jpeg" href="image/model.png" />
+  <link rel="stylesheet" href="style.css" />
+<style>
+.explore-btn {
+      display: inline-block;
+      margin: 10px auto;
+      padding: 15px 30px;
+      background-color: #f5c518;
+      color: black;
+      font-weight: bold;
+      text-transform: uppercase;
+      font-size: 1em;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.3s, background-color 0.3s;
+    }
+
+    .explore-btn:hover {
+      background-color: #ffe062;
+      transform: scale(1.05);
+    }
+    nav{
+      justify-content: space-between;
+      display: flex;
+      position: sticky;
+      background: purple;
+    }
+    nav h2 {
+      font-family: 'Orbitron', sans-serif;
+      color: white;
+      margin: 0;
+      font-size: 2em;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #f5c518;
+    }
+</style>
+
+</head>
+<body>
+
+
+  <nav>
+    <h2>&#x2654; Gautam's chess academy</h2>
+    <ul>
+    <Li><a href="#slide1">Home</a></Li>
+    <Li><a href="#slide2">Types</a></Li>
+    <li><a href="#slide3">Gallery</a></li>
+    <li><a href="#slide4">Myths</a></li>
+  </ul>
+  </nav>
+  
+  <div class="slides-container" tabindex="0">
+    <!-- Slide 1 -->
+    <section class="slide slide1" id="slide1" style="background-color: #181818;">
+      <h2>🔥 "Checkmate Your Limits at Gautam’s Chess Academy"</h2>
+      <h3>Feel the fire and might of the game of chess</h3>
+      <p>Enjoy this masterclass on how to become a world class chess player.</p>
+      <div class="image-row">
+        <img src="">
+      </div>
+     <br>
+     <center>
+      <a href="https://en.wikipedia.org/wiki/Dragon" target="_blank">
+      <button class="explore-btn" a href="https://en.wikipedia.org/wiki/Dragon">Learn More</button>
+    </a>
+    </center>
+  </section>
+
+    <!-- Slide 2 -->
+    <section class="slide slide2" id="slide2">
+      <h2>🌍 Types of Dragons</h2>
+      <ul>
+        <li><strong>Western Dragons:</strong> Fire-breathing, winged, fierce</li>
+        <li><strong>Eastern Dragons:</strong> Wise, long, weather-controlling</li>
+        <li><strong>Wyverns:</strong> Two-legged winged dragons</li>
+        <li><strong>Hydras:</strong> Many-headed beasts of Greek myth</li>
+      </ul>
+      <div class="image-row">
+        <img src="dragon_4.jpg" alt="Dragon 4" />
+        <img src="dragon_5.jpg" alt="Dragon 5" />
+        <img src="dragon_6.jpg" alt="Dragon 6" />
+      </div>
+    </section>
+
+    <!-- Slide 3 -->
+    <section class="slide slide3" id="slide3">
+      <h2>🌀 Dragon Carousel</h2>
+      <div class="slider" style="--quantity: 10">
+        <div class="item" style="--position: 1"><img src="dragon_1.jpg" /></div>
+        <div class="item" style="--position: 2"><img src="dragon_2.jpg" /></div>
+        <div class="item" style="--position: 3"><img src="dragon_3.jpg" /></div>
+        <div class="item" style="--position: 4"><img src="dragon_4.jpg" /></div>
+        <div class="item" style="--position: 5"><img src="dragon_5.jpg" /></div>
+        <div class="item" style="--position: 6"><img src="dragon_6.jpg" /></div>
+        <div class="item" style="--position: 7"><img src="dragon_7.jpg" /></div>
+        <div class="item" style="--position: 8"><img src="dragon_8.jpg" /></div>
+        <div class="item" style="--position: 9"><img src="dragon_9.jpg" /></div>
+        <div class="item" style="--position: 10"><img src="dragon_10.jpg" /></div>
+      </div>
+      <div class="model"></div>
+    </section>
+
+    <!-- Slide 4 -->
+    <section class="slide slide4" id="slide4">
+      <h2>📜 Dragon Myths</h2>
+      <p>
+        From Saint George's dragon to the Lung of Chinese myth, dragons have captivated stories and beliefs across time.
+      </p>
+      <p>"The dragon symbolizes strength, wisdom, and the magic that lies within us all."</p>
+    </section>
+  </div>
+
+  <footer>
+    <p>🛡️ Created by a Dragon Enthusiast | No fire-breathing required 🛡️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

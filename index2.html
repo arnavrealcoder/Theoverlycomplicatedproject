@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lamborghini | Luxury Redefined</title>
+    <link rel="icon" href="Logo.png" type="image/png">
+<style>
+     *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #D2D2D2;
+            background-image:
+            repeating-linear-gradient(
+                to right, transparent 0 100px,
+                #25283b22 100px 101px
+            ),
+            repeating-linear-gradient(
+                to bottom, transparent 0 100px,
+                #25283b22 100px 101px
+            );
+        }
+        
+        body::before{
+            position: absolute;
+            width: min(1400px, 90vw);
+            top: 10%;
+            left: 50%;
+            height: 90%;
+            transform: translateX(-50%);
+            content: '';
+            background-image: url(images/bg.png);
+            background-size: 100%;
+            background-repeat: no-repeat;
+            background-position: top center;
+            pointer-events: none;
+        }
+nav {
+      background-color: #111;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav h2 {
+      font-family: 'Orbitron', sans-serif;
+      color: #f5c518;
+      margin: 0;
+      font-size: 2em;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #f5c518;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 20px;
+    }
+
+    header h1 {
+      font-size: 3.5em;
+      letter-spacing: 2px;
+      font-family: 'Orbitron', sans-serif;
+      color: #f5c518;
+    }
+   
+    .description {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 1.1em;
+      color: #ccc;
+    }
+    .car-image {
+      display: block;
+      margin: 50px auto;
+      max-width: 90%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 0 40px rgba(255, 255, 255, 0.2);
+    }
+
+    .stats {
+      text-align: center;
+      font-size: 1.8em;
+      margin: 30px auto;
+      color: #f5c518;
+      max-width: 600px;
+    }
+    .info a:hover {
+      text-decoration: underline;
+    }
+
+    .explore-btn {
+      display: inline-block;
+      margin: 10px auto;
+      padding: 15px 30px;
+      background-color: #f5c518;
+      color: black;
+      font-weight: bold;
+      text-transform: uppercase;
+      font-size: 1em;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.3s, background-color 0.3s;
+    }
+
+    .explore-btn:hover {
+      background-color: #ffe062;
+      transform: scale(1.05);
+    }
+    .info {
+      max-width: 900px;
+     margin: auto;
+      padding: 0 20px;
+      font-size: 1.05em;
+      color: #ccc;
+    }
+
+    .info h2 {
+      color: #f5c518;
+    }
+
+    .info a {
+      color: #f5c518;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .socials a {
+      color: #f5c518;
+      margin: 0 10px;
+      text-decoration: none;
+      font-size: 1.2em;
+    }
+
+    .socials a:hover {
+      color: white;
+    }
+    
+    footer {
+      background-color: #111;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 60px;
+      color: #888;
+    }
+</style>
+<link rel="stylesheet" href="style2.css">
+</head>
+
+
+<body style="background: black;">  
+    <nav>
+    <h2>Lamborghini</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#stats">Performance</a></li>
+        <li><a href="#revuelto">Revuelto</a></li>
+        <li><a href="#footer">Contact</a></li>
+      </ul>
+
+    </nav>
+    <header>
+    <h1>Luxury Meets Power</h1>
+    
+    <p class="description">
+        Discover the future of performance at Lamborghini — where Italian craftsmanship meets revolutionary design.
+      Prepare to feel adrenaline like never before. 
+    </p>
+    </header>   
+
+    <img src="Lamboo.png" alt="Lamborghini Car" class="car-image" />
+    <div class="stats" id="stats">
+        <p><strong>Maximum Power:</strong> 747kW (Combined ICE + EE)</p>
+        <p><strong>Top Speed:</strong> &gt;350 km/h</p>
+        <p><strong>0–100 km/h:</strong> 2.5 seconds</p>
+    </div>
+    <section class="info" id="revuelto">
+        <h2>Introducing the Revuelto</h2>
+        <p>
+            Unleashed just before Lamborghini’s 60th anniversary, the Revuelto is a revolutionary HPEV hybrid supercar.
+            With a combined output of 1015 hp from a V12 engine and three electric motors, it’s the future of speed and sustainability.
+        </p>
+       <p>
+        It features a brand-new dual-clutch gearbox, groundbreaking aerodynamics, and the soul of a true racing machine.
+       </p>
+    <p>
+      Learn more at the
+      <a href="https://www.lamborghini.com/fr-en/mod%C3%A8les/revuelto#val-ht" target="_blank">official website</a>.
+    </p>
+    <a href="https://www.lamborghini.com/fr-en" target="_blank">
+      <button class="explore-btn" id="about">Explore Models</button>
+    </a>
+
+    </section>
+    <div class="banner" id="Gallery">
+        <div class="slider" style="--quantity: 10" class="Gallery">
+            <div class="item" style="--position: 1"><img src="Car1.jpg" alt="car"></div>
+            <div class="item" style="--position: 2"><img src="Car2.jpg" alt="car"></div>
+            <div class="item" style="--position: 3"><img src="Car3.jpg" alt="car"></div>
+            <div class="item" style="--position: 4"><img src="Car4.jpg" alt="car"></div>
+            <div class="item" style="--position: 5"><img src="Car5.jpg" alt="car"></div>
+            <div class="item" style="--position: 6"><img src="Car6.jpg" alt="car"></div>
+            <div class="item" style="--position: 7"><img src="car7.jpg" alt="car"></div>
+            <div class="item" style="--position: 8"><img src="Car8.jpg" alt="car"></div>
+            <div class="item" style="--position: 9"><img src="Car9.jpg" alt="car"></div>
+            <div class="item" style="--position: 10"><img src="Car10.jpg" alt="car"></div>
+        </div>
+        <div class="content">
+            
+            <div class="author">
+                <h2>-Arnav</h2>
+                <p><b>Web project</b></p>
+                <p>
+                   Let me know if you want more just like this!
+                </p>
+            </div>
+            <div class="model"></div>
+        </div>
+    </div>
+    <footer id="footer">
+        <p>&copy; 2025 Lamborghini. All Rights Reserved.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/lamborghini" target="_blank">Instagram</a>
+          <a href="https://www.youtube.com/user/Lamborghini" target="_blank">YouTube</a>
+          <a href="https://www.facebook.com/Lamborghini" target="_blank">Facebook</a>
+        </div>
+    </footer>
+</body>
+
+</html> 
